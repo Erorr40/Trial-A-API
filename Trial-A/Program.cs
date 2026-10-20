@@ -26,6 +26,7 @@ namespace Trial_A
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
             // commit 1
+            // commit 2 for branch1
             builder.Services.AddScoped<IAuthRepo, AuthRepo>();
             builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
             builder.Services.AddScoped(typeof(IGenaricRepo<>), typeof(GenaricRepo<>));
